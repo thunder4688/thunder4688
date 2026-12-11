@@ -1,67 +1,68 @@
+<!-- Thunder / GitHub profile
+     Native GitHub layout, with a real Research Desk screenshot.
+     No third-party badges, statistics widgets, or custom image assets.
+-->
 
-<h1 align="center">Brain | 不左不右中分头</h1>
+# ⚡ Thunder.
 
-<p align="center">
-  <b>Economics · Artificial Intelligence · Research Tools</b>
-</p>
+### Research better. Build useful things.
 
-<p align="center">
-  Exploring the intersection of economics and technology.
-</p>
+Economics · Artificial Intelligence · Independent software projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Economics-24476B?style=flat-square" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-286B60?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open_Science-65558F?style=flat-square" />
-</p>
+研究经济问题，也尝试用代码解决科研中的实际问题。
+
+[Projects](#selected-work) · [Research](#research-interests) · [Repositories ↗](https://github.com/thunder4688?tab=repositories)
 
 ---
 
-## 👋 About Me
+## Selected work
 
-关注经济学、人工智能与计算社会科学，
-探索 AI 在学术研究中的应用，
-构建实用、可复用的科研效率工具。
+<sub>01 / LATEST PROJECT</sub>
 
-Interested in the intersection of economics,
-artificial intelligence, and computational research.
+### [Research Desk — 智研](https://github.com/thunder4688/researchdesk)
 
-## 🔬 Research Interests
+**从文献阅读到论文写作的本地科研工作台。**
 
-- Economics & Finance
-- Artificial Intelligence & Large Language Models
-- Econometrics & Empirical Research
-- AI-assisted Academic Research
-- Computational Social Science
-- Open Science & Reproducible Research
+将结构化文献笔记、横向对比矩阵、研究线索和论文章节组织在同一工作空间，支持 Zotero 文献库接入与研究资料本地保存。
 
-## 📂 Featured Projects
+<a href="https://github.com/thunder4688/researchdesk">
+  <img src="https://raw.githubusercontent.com/thunder4688/researchdesk/main/docs/screenshots/dashboard.png" width="100%" alt="Research Desk 真实软件界面：研究概览">
+</a>
 
-| Project | Description |
-| :--- | :--- |
-| [Paper Close Reading](https://github.com/brain4688/paper-close-reading) | A structured Codex skill for academic paper reading, with seven stages, 26 questions, evidence notes, and progress tracking. |
-| [Graduation Photo Tool](https://github.com/brain4688/graduation-photo-tool) | A privacy-friendly browser-based photo editing tool with filters, typography, and high-resolution export. |
+<sub>Desktop App · Zotero Add-on · Local-first</sub>
 
-[View All Repositories](https://github.com/brain4688?tab=repositories)
-
-## 🛠️ Tools & Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Markdown-334155?style=flat-square&logo=markdown&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Codex-286B60?style=flat-square" />
-</p>
-
-## 🌐 Connect
-
-- GitHub: [@brain4688](https://github.com/brain4688)
-- Online Tool: [Graduation Photo Editor](https://brain4688.github.io/graduation-photo-tool/)
+[项目主页 ↗](https://github.com/thunder4688/researchdesk) &nbsp;·&nbsp; [下载软件 ↗](https://github.com/thunder4688/researchdesk/releases) &nbsp;·&nbsp; [使用指南 ↗](https://github.com/thunder4688/researchdesk/blob/main/USAGE.md)
 
 ---
 
-<p align="center">
-  <i>Stay curious. Think rigorously. Build openly.</i>
-</p>
+<sub>02 / RESEARCH TOOL</sub>
+
+### [Paper Close Reading](https://github.com/thunder4688/paper-close-reading)
+
+面向学术论文的 Codex 精读 Skill，提供七阶段、26 个结构化问题，以及证据笔记和阅读进度恢复。
+
+<sub>Python · Codex Skill</sub>
+
+[Explore repository ↗](https://github.com/thunder4688/paper-close-reading)
+
+---
+
+<sub>03 / WEB TOOL</sub>
+
+### [Graduation Photo Tool](https://github.com/thunder4688/graduation-photo-tool)
+
+一个在浏览器中本地运行的照片美化与排版工具，支持滤镜、文字排版和高清图片导出。
+
+<sub>HTML · JavaScript · Browser-based</sub>
+
+[Explore repository ↗](https://github.com/thunder4688/graduation-photo-tool)
+
+---
+
+## Research interests
+
+Economics / Empirical Research / AI-assisted Research / Open Research Tools
+
+**Central University of Finance and Economics (CUFE)**
+
+[View all repositories ↗
